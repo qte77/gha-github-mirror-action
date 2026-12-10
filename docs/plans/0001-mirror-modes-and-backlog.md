@@ -359,7 +359,8 @@ Strike the row in the PR that ships it; append `— PR #n`.
 `test_infra_files.bats` change; zero user value now — suggestion only) · implicit `source_pat`
 default (YAGNI, see Design decisions) · escaping PAT specials in the `sed` (documented limitation;
 real formats are safe) · generic N-target list input (YAGNI/AHA) · auto-creating missing target
-repos (out of scope; document "target must pre-exist").
+repos (out of scope; document "target must pre-exist") · metadata export of issues, PRs,
+comments and releases (#71; not part of this arc's modes, decide after the C2 rollout).
 
 ## Owner checkpoint (Phase B — one sitting, everything pre-staged by Phase A)
 
