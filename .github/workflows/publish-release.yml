@@ -20,7 +20,7 @@ on:
 
 jobs:
   publish:
-    uses: qte77/.github/.github/workflows/publish-release.yml@5ab0cecea3fee43a9c8f5858f7970a088313115e  # main @ 2026-09-09
+    uses: qte77/.github/.github/workflows/publish-release.yml@211883188e9cac2d13239d3ae240ce7c6d87bd5e  # main @ 2026-09-09
     with:
       tag: ${{ inputs.tag }}
     permissions:
